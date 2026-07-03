@@ -45,3 +45,26 @@ section .delete-button {
     border: none;
     border-radius: 8px;
 }
+.resault-data {
+    display: flex;
+    flex-direction: row;
+    margin-top: 2rem;
+    padding: 5px;
+    border: 1px solid black;
+    border-radius: 6px;
+    align-items: center;
+    justify-content: space-between;
+}
+.resault-data button {
+    padding: 8px;
+    border: none;
+    border-radius: 6px;
+}
+#edit {
+    background-color: #2E2EFF;
+    color: white;
+}
+#delete {
+    background-color: red;
+    color: yellow;
+}
