@@ -15,19 +15,26 @@
     <main>
         <section>
             <div class="input-data">
-                <input type="text" placeholder="Enter URL">
-                <button class="add-button">Add Bookmark</button>
-                <button class="delete-button">Delete All Bookmark</button>
+                <input type="text" placeholder="Enter URL" id="input-url">
+                <button class="add-button" id="add-button">Add Bookmark</button>
+                <button class="delete-button" id="delete-all">Delete All Bookmark</button>
             </div>
-            <div class="resault-data">
-                <p>https://search.brave.com/search?q=hello&source=desktop</p>
-                <div class="button">
-                    <button id="edit">Edit</button>
-                    <button id="delete">Delete</button>
+            <div class="resault-input" id="resault-input">
+                <div class="resault-data" id="resault-data">
+                    <p>https://search.brave.com/search?q=hello&source=desktop</p>
+                    <div class="button">
+                        <button id="edit">Edit</button>
+                        <button id="delete">Delete</button>
+                    </div>
                 </div>
             </div>
         </section>
+        <div class="edit">
+            <h2>Edit URL</h2>
+            <input type="text" placeholder="Edit url" id="input-edit">
+        </div>
     </main>
+    <script src="script.js"></script>
 </body>
 
 </html>
