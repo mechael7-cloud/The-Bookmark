@@ -9,11 +9,11 @@
 </head>
 
 <body>
-    <header>
+    <header id="header">
         <h1>My Bookmark</h1>
     </header>
     <main>
-        <section>
+        <section id="section">
             <div class="input-data">
                 <input type="text" placeholder="Enter URL" id="input-url">
                 <button class="add-button" id="add-button">Add Bookmark</button>
@@ -23,15 +23,16 @@
                 <div class="resault-data" id="resault-data">
                     <p>https://search.brave.com/search?q=hello&source=desktop</p>
                     <div class="button">
-                        <button id="edit">Edit</button>
+                        <button class='edit' id="edit">Edit</button>
                         <button id="delete">Delete</button>
                     </div>
                 </div>
             </div>
         </section>
-        <div class="edit">
+        <div class="edit" id="edit-url">
             <h2>Edit URL</h2>
             <input type="text" placeholder="Edit url" id="input-edit">
+            <button>add</button>
         </div>
     </main>
     <script src="script.js"></script>

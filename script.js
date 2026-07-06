@@ -3,7 +3,11 @@ const addButton = document.getElementById('add-button');
 const deleteAll = document.getElementById('delete-all');
 const editBookmark = document.getElementById('edit');
 const delelteBookmark = document.getElementById('delete');
-const resaultInput = document.getElementById('resault-input');
+const resaultInput = document.querySelector('.resault-input');
+const editUrl = document.getElementById('edit-url');
+const header = document.getElementById('header');
+const section = document.getElementById('section');
+const resaultData = document.getElementById('resault-data');
 let bookmark = [];
 
 addButton.addEventListener('click', () => {
@@ -22,6 +26,8 @@ addButton.addEventListener('click', () => {
 
 });
 
+
+
 function listBookmark () {
     const getData = JSON.parse(localStorage.getItem('dataBookmark')); // Mengambil data dari local storage untuk di tulis ke html
 
@@ -36,6 +42,14 @@ function listBookmark () {
     ).join(''); // Ini adalah class html yang akan di cetak pada saat ada data yang sudah di ambil di getData
 };
 
+resaultInput.addEventListener('click', (e) => {
+    const editButton = e.target.closest('#edit');
+    if(editButton) {
+        header.classList.toggle('blur');
+        section.classList.toggle('hidden');
+        editUrl.classList.add('show');   
+    }
+})
 
 
 
